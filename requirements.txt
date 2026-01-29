@@ -1,0 +1,4 @@
+pirc522
+prettytable
+colorama
+mysql-connector-python
